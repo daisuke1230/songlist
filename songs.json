@@ -1,0 +1,2516 @@
+{
+  "updated_at": "2026-12-14T04:17:55.489243+00:00",
+  "total": 231,
+  "songs": [
+    {
+      "id": "1e2f2a4ea292",
+      "title": "浪子回頭",
+      "artist": "茄子蛋",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "0f03f98c2599",
+      "title": "浪流連",
+      "artist": "茄子蛋",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "bfdddaea1f82",
+      "title": "麋先生MIXER【小朋友 Little Child】Official Music Video",
+      "artist": "麋先生MIXER",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "281ac040948f",
+      "title": "魚仔 (He-R) - 電視劇<花甲男孩轉大人>主題曲",
+      "artist": "盧廣仲 (Crowd Lu)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a7961c0470c2",
+      "title": "小酒窩",
+      "artist": "林俊傑 和 蔡卓妍",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7b44d95f546e",
+      "title": "我要快樂",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f73e52a00785",
+      "title": "西界",
+      "artist": "林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "31271fd9a69d",
+      "title": "他舉起右手點名（蘇打綠版）",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d27a9f908922",
+      "title": "小宇宙（蘇打綠版）",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "2da419536848",
+      "title": "關於妳的歌",
+      "artist": "李聖傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ef66d52fb056",
+      "title": "Marry Me",
+      "artist": "庸俗救星Vulgar Savior",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "877e2049355d",
+      "title": "傲嬌 (合作演出：艾怡良和徐佳瑩)",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a4164e6f0ecd",
+      "title": "求救訊號 (I’m Not OK)",
+      "artist": "Vast & Hazy",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cc90bcdfe3f3",
+      "title": "如煙",
+      "artist": "五月天 (Mayday)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "dca1323a584e",
+      "title": "晴る - Sunny",
+      "artist": "Yorushika",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b397ba604ecd",
+      "title": "與浪之間 (Waves)",
+      "artist": "Vast & Hazy",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0c00ffff4194",
+      "title": "白色戀歌",
+      "artist": "S.H.E",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3a098c890c4c",
+      "title": "愛呢",
+      "artist": "S.H.E",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "bc9f9966c784",
+      "title": "美麗新世界",
+      "artist": "S.H.E",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ada94dcf4772",
+      "title": "有一種悲傷 (電影《比悲傷更悲傷的故事》主題曲)",
+      "artist": "A-Lin",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "56e044f9cbf0",
+      "title": "我好想你（蘇打綠版）",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6775eb8e3cad",
+      "title": "小情歌（蘇打綠版）",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f4df6b5eeff2",
+      "title": "下雨的夜晚（蘇打綠版）",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6200b914be9f",
+      "title": "慢慢等",
+      "artist": "韋禮安",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4ba57bfc45f8",
+      "title": "幾分之幾 (You Complete Me) - 電影<花甲大人轉男孩>主題曲",
+      "artist": "盧廣仲 (Crowd Lu)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b92e171c928a",
+      "title": "光圈 feat. 香香 (合作演出：香香)",
+      "artist": "P!SCO",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3c991056b15b",
+      "title": "每當唱這首歌的時候",
+      "artist": "P!SCO",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ede9192926c3",
+      "title": "九百九十次戀愛",
+      "artist": "公館青少年 GGteens",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "60c871e34607",
+      "title": "平凡之路",
+      "artist": "朴树",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5925fb8b586f",
+      "title": "我只在乎你",
+      "artist": "鄧麗君",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e9e55b6adcbf",
+      "title": "光年之外 (電影 《Passengers》 中文主題曲)",
+      "artist": "G.E.M. 鄧紫棋",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4af83412c3fd",
+      "title": "拋物線",
+      "artist": "蔡健雅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d91cf8269839",
+      "title": "無底洞",
+      "artist": "蔡健雅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0a432103baab",
+      "title": "玫瑰少年",
+      "artist": "蔡依林",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a8692b9a365a",
+      "title": "特務J",
+      "artist": "蔡依林",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "35de72b81276",
+      "title": "愛你",
+      "artist": "陳芳語",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4a2b6976608b",
+      "title": "看我72變",
+      "artist": "蔡依林",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "94689cf20d8b",
+      "title": "怪美的",
+      "artist": "蔡依林",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6945138a2488",
+      "title": "含淚跳恰恰",
+      "artist": "謝金燕",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7a9356b123ab",
+      "title": "後來",
+      "artist": "劉若英",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "51960a0012e2",
+      "title": "锦鲤抄",
+      "artist": "银临 和 云の泣",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "57d76f641005",
+      "title": "喝采",
+      "artist": "鳳飛飛",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "93871a702fad",
+      "title": "沒那麽簡單",
+      "artist": "黃小琥",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ca99450ce3ab",
+      "title": "旅行的意義 (Travel is Meaningful)",
+      "artist": "陳綺貞 (Cheer Chen)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e623353852f8",
+      "title": "勢在必行",
+      "artist": "陳勢安 和 畢書盡",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3cbb8b3f6f26",
+      "title": "天后",
+      "artist": "陳勢安",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f79f1a071667",
+      "title": "K歌之王 (國)",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f3f5f86627d3",
+      "title": "愛情轉移",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5aa78acaeb27",
+      "title": "Last Order (國)",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "474394885f77",
+      "title": "十年 (國)",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c1f0ae8c4367",
+      "title": "孤勇者 (《英雄聯盟：雙城之戰》動畫劇集中文主題曲)",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "daca96372664",
+      "title": "不是因為天氣晴朗才愛你",
+      "artist": "理想混蛋Bestards",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ad9625726a37",
+      "title": "燕尾蝶",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ab3b4fc18689",
+      "title": "會呼吸的痛",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "932d8e6f7977",
+      "title": "勇氣",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e027b3263894",
+      "title": "可惜不是你",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c6694d5b556a",
+      "title": "寧夏",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "8f7b06d06cef",
+      "title": "分手快樂(獨唱版)",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "bc60622f27a4",
+      "title": "小手拉大手",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c7d4774eede4",
+      "title": "寶貝 (In a Day)",
+      "artist": "張懸",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a8aa43ff9e0d",
+      "title": "隱形的翅膀",
+      "artist": "張韶涵",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d5d9f046d6be",
+      "title": "歐若拉",
+      "artist": "張韶涵",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "da369b4754e1",
+      "title": "最想念的季節",
+      "artist": "品冠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5097146f3118",
+      "title": "童話",
+      "artist": "光良",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "61c172d16f53",
+      "title": "口袋的天空",
+      "artist": "張韶涵",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "69ff2420e924",
+      "title": "連名帶姓",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d4b5119fdf43",
+      "title": "過火",
+      "artist": "張信哲",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "474babc88741",
+      "title": "春泥",
+      "artist": "庾澄慶",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7df95ac85f9e",
+      "title": "夜空中最亮的星",
+      "artist": "逃跑計劃",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "dc13529762ac",
+      "title": "身騎白馬",
+      "artist": "徐佳瑩",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f49e802c2199",
+      "title": "家家酒",
+      "artist": "家家 (JiaJia)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4c46ca286c8a",
+      "title": "無樂不作",
+      "artist": "范逸臣",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "bd2190f57228",
+      "title": "第一天",
+      "artist": "孫燕姿",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e81927a9921a",
+      "title": "天黑黑",
+      "artist": "孫燕姿",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f12a2613f8d0",
+      "title": "黑白配",
+      "artist": "范瑋琪",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "55a840930218",
+      "title": "國境之南",
+      "artist": "范逸臣",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f82d1c77e742",
+      "title": "放生",
+      "artist": "范逸臣",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "67de066c82de",
+      "title": "再見的時候-電影〈陽光女子合唱團〉主題曲-再見版",
+      "artist": "洪佩瑜",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "fc5d2197cbcb",
+      "title": "下雨天",
+      "artist": "Nan Quan Mama",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5ddd884079f8",
+      "title": "江南",
+      "artist": "林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f9cd1dd6734c",
+      "title": "一千年以後",
+      "artist": "JJ林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0d6b66ef34d1",
+      "title": "幸福在歌唱 (電影《陽光女子合唱團》幸福版主題曲)",
+      "artist": "A-Lin",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "099cd9a3ded7",
+      "title": "不為誰而作的歌",
+      "artist": "林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7dd1c5799f50",
+      "title": "咖啡在等一個人",
+      "artist": "周慧敏",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4c465a152272",
+      "title": "我當你空氣",
+      "artist": "旺福",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "effaed1a9c25",
+      "title": "我可以",
+      "artist": "蔡旻佑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b83f1ec4989e",
+      "title": "私奔到月球",
+      "artist": "五月天+陳綺貞",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c0aba5db4933",
+      "title": "沿海地帶",
+      "artist": "弦子",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a2d2503fc767",
+      "title": "稻香",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "18413a9e7dcf",
+      "title": "七里香",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f6c93866a799",
+      "title": "告白氣球",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a7a486feabda",
+      "title": "征服",
+      "artist": "那英",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f08ccc97dbef",
+      "title": "喜劇之王",
+      "artist": "李榮浩",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0aa504fa604d",
+      "title": "痴心絕對",
+      "artist": "李聖傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f646818c354f",
+      "title": "擁抱",
+      "artist": "五月天",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "614a196dcb68",
+      "title": "不曾回來過 (電視劇\"通靈少女\"插曲)",
+      "artist": "李千娜",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d6da388109f3",
+      "title": "少女變成了一隻甲蟲",
+      "artist": "吾橋有水 FloodingBridge",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cf0e22589ed5",
+      "title": "再出發",
+      "artist": "任賢齊|阿牛",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6359ef52740b",
+      "title": "對摺",
+      "artist": "任賢齊",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "2b6bf43ea7de",
+      "title": "是什麼讓我遇見這樣的你",
+      "artist": "白安",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b84e6e760945",
+      "title": "當你孤單你會想起誰",
+      "artist": "張棟樑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "73c8c89c422d",
+      "title": "孤單北半球",
+      "artist": "林依晨",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e4f2ec52a792",
+      "title": "魔鬼中的天使(Angel devil)",
+      "artist": "田馥甄",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "761a0e391536",
+      "title": "熱帶雨林",
+      "artist": "S.H.E",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "52bf44461c47",
+      "title": "寂寞寂寞就好",
+      "artist": "田馥甄",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "9ca71b318576",
+      "title": "不醉不會",
+      "artist": "田馥甄",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "d5ed9a92f834",
+      "title": "小幸運(我的少女時代電影主題曲)",
+      "artist": "田馥甄",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "2e90b2664331",
+      "title": "紅豆",
+      "artist": "方大同",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4d6b29f8e8dd",
+      "title": "曹操",
+      "artist": "JJ林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b8a4f4e74e4d",
+      "title": "當你",
+      "artist": "林俊傑",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "16418485696d",
+      "title": "笑忘歌",
+      "artist": "五月天 (Mayday)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3d25afa8c131",
+      "title": "紅蜻蜓",
+      "artist": "小虎隊",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0e2e01c2c140",
+      "title": "血腥愛情故事",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a18e2bfd5374",
+      "title": "薇多莉亞的秘密",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "48c2d0f2c1c0",
+      "title": "外套",
+      "artist": "動力火車",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4869edcc1920",
+      "title": "彩虹",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "fee7b3f82356",
+      "title": "千年之戀",
+      "artist": "信樂團",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7a13a318b34f",
+      "title": "千年之戀",
+      "artist": "F.I.R",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f40378d73359",
+      "title": "我們的愛",
+      "artist": "飛兒樂團",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3d1dcef9429e",
+      "title": "月牙灣",
+      "artist": "飛兒樂團",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3cd9c34f970f",
+      "title": "被馴服的象",
+      "artist": "蔡健雅",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "73a775db3fac",
+      "title": "我反芻著你留下的寂寞 (The Endless Rumination)",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "314abeebf0b0",
+      "title": "再遇見",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0373afbe8968",
+      "title": "給你一瓶魔法藥水",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7a9630c9a097",
+      "title": "100個太陽月亮",
+      "artist": "棉花糖",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "faca9c7e5c5e",
+      "title": "馬戲團公約",
+      "artist": "棉花糖",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b44ad9b4bf1e",
+      "title": "我想要佔據你",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "28e3ecbdfdab",
+      "title": "丢了你",
+      "artist": "井胧",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0859e6617847",
+      "title": "披星戴月的想你",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "dfa91b41ef15",
+      "title": "海上的人",
+      "artist": "滅火器, 楊大正 Sam Yang",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5d76b069949f",
+      "title": "愛上",
+      "artist": "小宇宋念宇",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "385331742b23",
+      "title": "淚海",
+      "artist": "許茹芸",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e39c18814916",
+      "title": "寄明月",
+      "artist": "SING女团",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "1b83217179c0",
+      "title": "斑馬",
+      "artist": "宋冬野",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "de4c153f3742",
+      "title": "一個人想著一個人",
+      "artist": "曾沛慈",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "902c3cca6f96",
+      "title": "朋友",
+      "artist": "周建華",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5fbc6a615c7d",
+      "title": "愛人與被愛的姿態",
+      "artist": "甜約翰 Sweet John",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "69395ffa0590",
+      "title": "凄美地",
+      "artist": "郭頂",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "94a3b8007357",
+      "title": "太陽色的獅子",
+      "artist": "陳昊森",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6d9491f14064",
+      "title": "勇氣",
+      "artist": "棉子",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "be3afa94498f",
+      "title": "我愛他",
+      "artist": "丁噹",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cc41b3e6d81d",
+      "title": "致青春",
+      "artist": "八三夭",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7018c5d6b87a",
+      "title": "致姍姍來遲的你 Live",
+      "artist": "林宥嘉",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ca573cc63a77",
+      "title": "畢竟深愛過",
+      "artist": "六哲",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5f6e1bb9ed86",
+      "title": "所以我停下來",
+      "artist": "那我懂你意思了",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "64194caf3b45",
+      "title": "嗜愛動物",
+      "artist": "廉先生",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "66e4af76ad8f",
+      "title": "愛情你比我想的閣較偉大",
+      "artist": "茄子蛋",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7461eefb01f6",
+      "title": "我反芻著你留下的寂寞",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ae3089fb7c12",
+      "title": "人質",
+      "artist": "張惠妹",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "bea5bde48ff1",
+      "title": "愛到無命不知驚",
+      "artist": "王識賢",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "517c0eb1db29",
+      "title": "大海",
+      "artist": "張雨生",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e93b2eb000cb",
+      "title": "夢醒時分",
+      "artist": "陳淑樺",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ec0271104fcf",
+      "title": "眉飛色舞PLUS",
+      "artist": "鄭秀文",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "307cea872402",
+      "title": "好久不見",
+      "artist": "陳奕迅",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6e0d58a525dc",
+      "title": "再見王子",
+      "artist": "棉花糖",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4665851b35e6",
+      "title": "路過人間",
+      "artist": "郁可唯",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e76197cba0d8",
+      "title": "懦弱",
+      "artist": "TRASH",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ca5877b103b5",
+      "title": "好好先生",
+      "artist": "蕭煌奇",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "9331450cda7d",
+      "title": "貓",
+      "artist": "DISH//",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5ebaffc4c250",
+      "title": "レオ",
+      "artist": "優里",
+      "language": "日文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a488286a0590",
+      "title": "數到十",
+      "artist": "曾沛慈",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ce5a3749a747",
+      "title": "運轉人生",
+      "artist": "邱軍",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "8379aaf39f6b",
+      "title": "愚者",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "00bb519657ac",
+      "title": "伊的身邊已經有別人2023",
+      "artist": "許富凱、血肉果汁機",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5eb3dd096bd5",
+      "title": "離開的一路上",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6b5d5539aacf",
+      "title": "我就想你",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "80bdfee8b043",
+      "title": "準明星",
+      "artist": "徐佳瑩",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7fd091ca91b7",
+      "title": "愛不愛我",
+      "artist": "邱軍",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e9a182016ccf",
+      "title": "沒有如果",
+      "artist": "梁靜茹",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "38afd8818d69",
+      "title": "南山南",
+      "artist": "馬頔",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "1adf1bb5eb92",
+      "title": "健康歌",
+      "artist": "夜貓組",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "367958cb3cd1",
+      "title": "永不失聯的愛",
+      "artist": "周興哲",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4145f541cb07",
+      "title": "像風一樣",
+      "artist": "薛之謙",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "b60ecfee6c0e",
+      "title": "追追追 Live",
+      "artist": "蘇打綠",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "4e733f3ad1fb",
+      "title": "艷火",
+      "artist": "張懸",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0f54bb29736d",
+      "title": "北極星的眼淚",
+      "artist": "張棟樑",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "a70bb55e366f",
+      "title": "交換餘生",
+      "artist": "林俊傑",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "fb80884966eb",
+      "title": "說愛你",
+      "artist": "JOLIN蔡依林",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "08250e8693c7",
+      "title": "尋人啟事",
+      "artist": "徐佳瑩",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "3eba033d4b05",
+      "title": "水星記",
+      "artist": "郭頂",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "825c484f96fe",
+      "title": "雨蝶",
+      "artist": "李翊君",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "021274796ab2",
+      "title": "單身情歌",
+      "artist": "林志炫",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "dec7dd4dec46",
+      "title": "倒帶",
+      "artist": "JOLIN蔡依林",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "52c042466d20",
+      "title": "靜悄悄",
+      "artist": "大泫",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cb4501e84e64",
+      "title": "美好的事可不可以發生在我身上",
+      "artist": "康士坦的變化球",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "1a917adc9142",
+      "title": "一念之間",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "8274898dddb6",
+      "title": "醜人多作怪",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "9ddce15fbd9f",
+      "title": "習慣不習慣",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e3ec6548c0b6",
+      "title": "再見，沒能對你說",
+      "artist": "吾橋有水 FloodingBridge",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c7c18b3372f1",
+      "title": "夜貓",
+      "artist": "丁噹",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "56636ca62aca",
+      "title": "降雨機率",
+      "artist": "甜約翰 Sweet John",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e1b83f7117ac",
+      "title": "行星",
+      "artist": "理想混蛋",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "70f2e17c84ee",
+      "title": "天使",
+      "artist": "五月天",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "49562264f417",
+      "title": "與海無關",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6875d81e4dea",
+      "title": "致姍姍來遲的你",
+      "artist": "阿肆、林宥嘉",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "bee60d0d09fd",
+      "title": "兒歌",
+      "artist": "張懸",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "96410d1bfa97",
+      "title": "好不容易",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cc117f4d4cba",
+      "title": "シャルル",
+      "artist": "Rib",
+      "language": "日文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "2f3281ae5e90",
+      "title": "與我無關",
+      "artist": "阿冗",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e62c578e8bf2",
+      "title": "500天",
+      "artist": "九九",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "51cb754bd503",
+      "title": "還可以愛嗎",
+      "artist": "黃霄雲",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "385e60aecd14",
+      "title": "丟了你",
+      "artist": "井朧",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5ad00a1b6162",
+      "title": "會嗎",
+      "artist": "王靖雯",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f729fcaf4e75",
+      "title": "摯友",
+      "artist": "A-Lin",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "aada1374df88",
+      "title": "受夠",
+      "artist": "周興哲",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "cd05af5cbbe7",
+      "title": "愛人錯過",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "14b99e4baa85",
+      "title": "倫敦的愛情",
+      "artist": "Shadya Lan",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "ff2584889e55",
+      "title": "島嶼天光",
+      "artist": "滅火器",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "eb3516d9927f",
+      "title": "長途夜車",
+      "artist": "滅火器",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "60d378b11d93",
+      "title": "晚安台灣",
+      "artist": "滅火器",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "47a723f74e5d",
+      "title": "缺口",
+      "artist": "庾澄慶",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "9ea84bd57860",
+      "title": "安靜",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f155abfd0943",
+      "title": "等一個人",
+      "artist": "林芯儀",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c941a6fb6d87",
+      "title": "你敢不敢",
+      "artist": "徐佳瑩",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "addec804934e",
+      "title": "說好不哭",
+      "artist": "周杰倫、五月天阿信",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "47ebd38b4313",
+      "title": "刻在我心底的名字",
+      "artist": "盧廣仲",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "2bfac55faf26",
+      "title": "好好（想把你寫成一首歌）",
+      "artist": "五月天",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "327c6486f205",
+      "title": "閣愛妳一擺",
+      "artist": "茄子蛋",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "55e170c83c93",
+      "title": "突然好想你",
+      "artist": "五月天",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "dcb4d0f7eb08",
+      "title": "煙幕",
+      "artist": "陳忻玥",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "76ed3b74f7a9",
+      "title": "萬千花蕊慈母悲哀",
+      "artist": "珂拉琪 Collage",
+      "language": "台語",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "512e0e21e20b",
+      "title": "走建國路回家但後座少ㄌ泥",
+      "artist": "多多 x 以捷",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f42ed86d22c2",
+      "title": "再見煙火",
+      "artist": "卓義峯",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "38ff771a2555",
+      "title": "在這座城市遺失了你",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "6ebe58b8beda",
+      "title": "如果可以",
+      "artist": "韋禮安",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "fa3070552100",
+      "title": "風衣",
+      "artist": "孫燕姿",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "79bcfc622363",
+      "title": "王妃",
+      "artist": "蕭敬騰",
+      "language": "中文",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0d2c49a02626",
+      "title": "愛在夏天",
+      "artist": "告五人",
+      "language": "中文",
+      "tags": [
+        "男女合唱"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0855a346eba3",
+      "title": "我懷念的",
+      "artist": "孫燕姿",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "df51c46b1a60",
+      "title": "無眠",
+      "artist": "蘇打綠",
+      "language": "台語",
+      "tags": [
+        "男聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "05e1320eec38",
+      "title": "遇見",
+      "artist": "孫燕姿",
+      "language": "中文",
+      "tags": [
+        "女聲"
+      ],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    }
+  ]
+}

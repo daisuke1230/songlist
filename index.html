@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>歌回歌單 | 點歌清單</title>
+  <style>
+    :root {
+      --bg: #09090b;
+      --card: #18181b;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #8b5cf6;
+      --accent-soft: rgba(139, 92, 246, 0.16);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.5;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+    header { margin-bottom: 20px; }
+    h1 { margin: 0 0 4px; font-size: 1.5rem; }
+    .sub { color: var(--muted); font-size: 0.875rem; }
+    .controls { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; position: sticky; top: 0; background: rgba(9,9,11,0.92); backdrop-filter: blur(8px); padding: 10px 0; z-index: 10; }
+    input[type="search"] {
+      width: 100%; padding: 10px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--card); color: var(--text);
+      font-size: 0.95rem; outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--accent); }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      border: 1px solid var(--border); background: var(--card); color: var(--muted);
+      padding: 4px 12px; border-radius: 999px; font-size: 0.8rem; cursor: pointer;
+    }
+    .pill.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+    .list { display: flex; flex-direction: column; gap: 8px; }
+    .row {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 12px 14px; border-radius: 12px; background: var(--card);
+      border: 1px solid var(--border); cursor: pointer; transition: border-color .15s, transform .08s;
+    }
+    .row:hover { border-color: var(--accent); }
+    .row:active { transform: scale(0.995); }
+    .info { min-width: 0; }
+    .title { font-weight: 600; font-size: 0.95rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .meta { font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 2px; }
+    .badge { font-size: 0.7rem; padding: 1px 7px; border-radius: 999px; background: var(--accent-soft); color: #c4b5fd; }
+    .prof-mastered { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid rgba(16, 185, 129, 0.35); }
+    .prof-familiar { background: rgba(14, 165, 233, 0.16); color: #7dd3fc; border: 1px solid rgba(14, 165, 233, 0.35); }
+    .prof-learning { background: rgba(245, 158, 11, 0.16); color: #fcd34d; border: 1px solid rgba(245, 158, 11, 0.35); }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .divider { width: 1px; height: 16px; background: var(--border); margin: 0 2px; }
+    .copy-hint { font-size: 0.75rem; color: var(--muted); shrink: 0; white-space: nowrap; }
+    .empty { text-align: center; color: var(--muted); padding: 48px 0; }
+    .toast {
+      position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(16px);
+      background: #10b981; color: #052e16; font-weight: 600; font-size: 0.875rem;
+      padding: 10px 18px; border-radius: 999px; opacity: 0; pointer-events: none;
+      transition: opacity .2s, transform .2s; box-shadow: 0 10px 25px rgba(0,0,0,.4);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎤 歌回歌單</h1>
+      <div class="sub" id="summary">點擊任一首歌即可複製歌名，直接貼到聊天室點歌！</div>
+    </header>
+
+    <div class="controls">
+      <input id="search" type="search" placeholder="搜尋歌名、歌手、熟練度或標籤..." />
+      <div class="pill-row">
+        <div class="pills" id="lang-pills"></div>
+        <div class="pills" id="prof-pills"></div>
+      </div>
+    </div>
+
+    <div class="list" id="list"></div>
+  </div>
+  <div class="toast" id="toast">已複製歌名！</div>
+
+  <script>
+    let allSongs = [];
+    let activeLang = 'all';
+    let activeProf = 'all';
+    let toastTimer = null;
+
+    const PROF_META = {
+      mastered: { label: '🔥 熟悉', cls: 'badge prof-mastered', search: '熟悉' },
+      familiar: { label: '✨ 普通', cls: 'badge prof-familiar', search: '普通' },
+      learning: { label: '📝 不熟', cls: 'badge prof-learning', search: '不熟' },
+    };
+
+    function normCat(val) {
+      return val || '中文';
+    }
+
+    function showToast(text) {
+      const el = document.getElementById('toast');
+      el.textContent = text;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 1800);
+    }
+
+    function copySong(song) {
+      const text = song.artist ? `${song.title} - ${song.artist}` : song.title;
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(`已複製「${song.title}」，快貼到聊天室！`);
+      }).catch(() => {
+        showToast(`請手動複製：${text}`);
+      });
+    }
+
+    function renderPills() {
+      const wrap = document.getElementById('lang-pills');
+      wrap.innerHTML = '';
+      const cats = ['all', ...Array.from(new Set(allSongs.map(s => normCat(s.language))))];
+      cats.forEach((key) => {
+        const btn = document.createElement('button');
+        btn.className = 'pill' + (activeLang === key ? ' active' : '');
+        btn.textContent = key === 'all' ? '全部' : key;
+        btn.onclick = () => { activeLang = key; renderPills(); renderList(); };
+        wrap.appendChild(btn);
+      });
+
+      const profWrap = document.getElementById('prof-pills');
+      profWrap.innerHTML = '';
+      const hasAnyProf = allSongs.some(s => s.proficiency && PROF_META[s.proficiency]);
+      if (hasAnyProf) {
+        const div = document.createElement('span');
+        div.className = 'divider';
+        profWrap.appendChild(div);
+        const profKeys = ['all', 'mastered', 'familiar', 'learning'];
+        profKeys.forEach((key) => {
+          const btn = document.createElement('button');
+          btn.className = 'pill' + (activeProf === key ? ' active' : '');
+          btn.textContent = key === 'all' ? '全部熟練度' : PROF_META[key].label;
+          btn.onclick = () => { activeProf = key; renderPills(); renderList(); };
+          profWrap.appendChild(btn);
+        });
+      }
+    }
+
+    function renderList() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      const listEl = document.getElementById('list');
+      const filtered = allSongs.filter(s => {
+        if (activeLang !== 'all' && normCat(s.language) !== activeLang) return false;
+        if (activeProf !== 'all' && (s.proficiency || '') !== activeProf) return false;
+        if (!q) return true;
+        const profSearch = (s.proficiency && PROF_META[s.proficiency]?.search) || '';
+        return (s.title || '').toLowerCase().includes(q)
+          || (s.artist || '').toLowerCase().includes(q)
+          || profSearch.includes(q)
+          || (s.tags || []).some(t => t.toLowerCase().includes(q));
+      });
+
+      if (!filtered.length) {
+        listEl.innerHTML = '<div class="empty">找不到符合條件的歌曲</div>';
+        return;
+      }
+
+      listEl.innerHTML = '';
+      filtered.forEach(song => {
+        const row = document.createElement('div');
+        row.className = 'row';
+        row.onclick = () => copySong(song);
+
+        const info = document.createElement('div');
+        info.className = 'info';
+
+        const title = document.createElement('div');
+        title.className = 'title';
+        title.textContent = (song.favorite ? '★ ' : '') + song.title;
+
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        const artistSpan = document.createElement('span');
+        artistSpan.textContent = song.artist || '未知歌手';
+        meta.appendChild(artistSpan);
+
+        const langBadge = document.createElement('span');
+        langBadge.className = 'badge';
+        langBadge.textContent = normCat(song.language);
+        meta.appendChild(langBadge);
+
+        if (song.proficiency && PROF_META[song.proficiency]) {
+          const profBadge = document.createElement('span');
+          profBadge.className = PROF_META[song.proficiency].cls;
+          profBadge.textContent = PROF_META[song.proficiency].label;
+          meta.appendChild(profBadge);
+        }
+
+        (song.tags || []).forEach(t => {
+          const tagSpan = document.createElement('span');
+          tagSpan.textContent = `#${t}`;
+          meta.appendChild(tagSpan);
+        });
+
+        info.appendChild(title);
+        info.appendChild(meta);
+
+        const hint = document.createElement('div');
+        hint.className = 'copy-hint';
+        hint.textContent = '點擊複製';
+
+        row.appendChild(info);
+        row.appendChild(hint);
+        listEl.appendChild(row);
+      });
+    }
+
+    document.getElementById('search').addEventListener('input', renderList);
+
+    fetch('./songs.json', { cache: 'no-store' })
+      .then(r => r.json())
+      .then(data => {
+        allSongs = data.songs || [];
+        const updated = data.updated_at ? new Date(data.updated_at).toLocaleString() : '';
+        document.getElementById('summary').textContent =
+          `共 ${allSongs.length} 首歌 · 點擊任一首歌即可複製歌名貼到聊天室${updated ? ` · 更新於 ${updated}` : ''}`;
+        renderPills();
+        renderList();
+      })
+      .catch(() => {
+        document.getElementById('list').innerHTML = '<div class="empty">尚未同步歌單資料 (songs.json)</div>';
+      });
+  </script>
+</body>
+</html>
