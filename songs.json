@@ -1,7 +1,187 @@
 {
-  "updated_at": "2026-12-18T16:36:12.971212+00:00",
-  "total": 231,
+  "updated_at": "2026-12-18T17:00:12.357097+00:00",
+  "total": 249,
   "songs": [
+    {
+      "id": "2a4e00fe2b15",
+      "title": "煎熬",
+      "artist": "李佳薇",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "5c53b25ac2c5",
+      "title": "洋蔥",
+      "artist": "楊宗緯",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "13a51cfbc3de",
+      "title": "下一個天亮",
+      "artist": "郭靜",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "fc2ed12a9d54",
+      "title": "心牆",
+      "artist": "郭靜",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "bf446534a85b",
+      "title": "有星星的晚上",
+      "artist": "旺福",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "2374a30e4340",
+      "title": "陽光宅男",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "dc86f5ec5c86",
+      "title": "說好的幸福呢",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "4fcd9385d88b",
+      "title": "青花瓷",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": false
+    },
+    {
+      "id": "53c6dee0136b",
+      "title": "後來的我們",
+      "artist": "五月天 (Mayday)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "e5644b619f6b",
+      "title": "乾杯",
+      "artist": "五月天 (Mayday)",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "42f1cde7f257",
+      "title": "聽見下雨的聲音",
+      "artist": "周杰倫",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "c1d3a3ba8094",
+      "title": "泡沫",
+      "artist": "G.E.M. 鄧紫棋",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "87e9bb4dff55",
+      "title": "雨愛",
+      "artist": "楊丞琳",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "0fabe40de887",
+      "title": "至少還有你",
+      "artist": "林憶蓮",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "469d619d823b",
+      "title": "失戀無罪",
+      "artist": "A-Lin",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "f93caa7ddb30",
+      "title": "千里之外",
+      "artist": "周杰倫 和 費玉清",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "7c513d25630c",
+      "title": "太陽",
+      "artist": "邱振哲",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
+    {
+      "id": "9c2202ff22f5",
+      "title": "甲乙丙丁Strangers",
+      "artist": "李佳薇",
+      "language": "中文",
+      "tags": [],
+      "proficiency": "",
+      "favorite": false,
+      "has_instrumental": true
+    },
     {
       "id": "1e2f2a4ea292",
       "title": "浪子回頭",
@@ -146,9 +326,9 @@
       "id": "dca1323a584e",
       "title": "晴る - Sunny",
       "artist": "Yorushika",
-      "language": "中文",
+      "language": "日文",
       "tags": [],
-      "proficiency": "",
+      "proficiency": "learning",
       "favorite": false,
       "has_instrumental": true
     },
@@ -1640,11 +1820,11 @@
       "id": "9331450cda7d",
       "title": "貓",
       "artist": "DISH//",
-      "language": "中文",
+      "language": "日文",
       "tags": [
         "男聲"
       ],
-      "proficiency": "",
+      "proficiency": "learning",
       "favorite": false,
       "has_instrumental": true
     },
