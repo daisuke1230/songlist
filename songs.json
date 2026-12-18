@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:17:55.489243+00:00",
+  "updated_at": "2026-12-18T16:36:12.971212+00:00",
   "total": 231,
   "songs": [
     {
@@ -10,7 +10,7 @@
       "tags": [],
       "proficiency": "",
       "favorite": false,
-      "has_instrumental": false
+      "has_instrumental": true
     },
     {
       "id": "0f03f98c2599",
@@ -20,7 +20,7 @@
       "tags": [],
       "proficiency": "",
       "favorite": false,
-      "has_instrumental": false
+      "has_instrumental": true
     },
     {
       "id": "bfdddaea1f82",
